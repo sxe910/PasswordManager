@@ -1,0 +1,60 @@
+# --- Project-specific: never commit vault data or backups ---
+vault.dat
+*.dat
+*.bak
+Perskaitykite.txt
+
+# --- Build output ---
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+publish/
+*.exe
+*.dll
+*.pdb
+
+# --- Visual Studio ---
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.csproj.user
+launchSettings.json.user
+.vscode/
+*.rsuser
+
+# --- JetBrains Rider ---
+.idea/
+*.sln.iml
+
+# --- Tests and coverage ---
+TestResults/
+[Tt]est[Rr]esult*/
+coverage/
+*.coverage
+*.coveragexml
+
+# --- NuGet ---
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# --- Logs and temp files ---
+*.log
+*.tmp
+*.temp
+
+# --- OS files ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Archives (never upload zipped copies of the project) ---
+*.zip
+*.7z
+*.rar

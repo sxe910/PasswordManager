@@ -1,0 +1,17 @@
+﻿<Window x:Class="SlaptazodziuTvarkykle.AtrakinimoLangas"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Atrakinti Seifą" Height="397" Width="791" 
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize" Background="#F3F3F3">
+
+    <StackPanel VerticalAlignment="Center" Margin="30">
+        <TextBlock Text="Sveiki atvykę" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,10" Foreground="#333333"/>
+        <TextBlock Text="Įveskite pagrindinį slaptažodį seifo atrakinimui:" FontSize="12" Foreground="#666666" Margin="0,0,0,15" HorizontalAlignment="Center"/>
+
+        <PasswordBox x:Name="MasterPasswordBox" Height="35" FontSize="14" VerticalContentAlignment="Center" Margin="0,0,0,15"/>
+
+        <TextBlock x:Name="ErrorTextBlock" Foreground="Red" FontSize="12" Margin="0,0,0,10" HorizontalAlignment="Center" Visibility="Collapsed"/>
+
+        <Button Content="Atrakinti Seifą" Height="35" Background="#007ACC" Foreground="White" FontWeight="Bold" FontSize="14" Click="UnlockButton_Click"/>
+    </StackPanel>
+</Window>
